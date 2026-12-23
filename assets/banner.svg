@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Nisarg Shah, Data Scientist. Data Science, ML, Analytics. MSc Big Data Analytics.">
+  <rect width="1200" height="300" rx="8" fill="#0A0A0A"/>
+  <text x="1180" y="262" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="220" font-weight="700" fill="#FFFFFF" fill-opacity="0.04">DATA</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="118" font-size="76" font-weight="700" letter-spacing="-2" fill="#FAFAFA">Nisarg Shah</text>
+    <rect x="64" y="148" width="242" height="38" rx="19" fill="#FF2335"/>
+    <text x="185" y="173" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="3" fill="#FFFFFF">DATA SCIENTIST</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#A1A1A1" font-size="17">
+    <rect x="64" y="217" width="3" height="28" fill="#FF2335"/>
+    <text x="82" y="237">Data Science · ML · Analytics  /  MSc Big Data Analytics</text>
+  </g>
+</svg>
